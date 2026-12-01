@@ -1,0 +1,34 @@
+# High-speed PCB RFQ and stackup templates
+
+These engineering formats help organize a high-speed or controlled-impedance PCB fabrication discussion. Tovior is a PCB manufacturer; the files can also support an independent project review.
+
+> **Illustrative planning starting points, not qualified production stackups.** The examples are not measured results, certificates, completed qualifications, or authorization to manufacture a particular design. Confirm the design and acceptance plan with the fabricator.
+
+## Included files
+
+- [High-speed PCB RFQ checklist](templates/csv/tovior-high-speed-pcb-rfq-checklist.csv)
+- Illustrative reference constructions: [8-layer](templates/csv/tovior-8layer-reference-stackup.csv), [10-layer](templates/csv/tovior-10layer-reference-stackup.csv), [12-layer](templates/csv/tovior-12layer-reference-stackup.csv), [14-layer](templates/csv/tovior-14layer-reference-stackup.csv), and [16-layer](templates/csv/tovior-16layer-reference-stackup.csv) CSV files
+- [Ten application-specific planning blueprints and overview](blueprints/reference-stackup-blueprints.md)
+- [Sources and rights](SOURCES.md), [MIT License](LICENSE), and [SHA-256 checksums](SHA256SUMS)
+
+The five stackup CSVs contain examples, not approved pressed constructions or calculated impedance results. The 4- and 6-layer cases are planning notes only; no 4- or 6-layer CSV is included. The ten planning notes do not specify complete layer-by-layer stackups, and the separate CSV constructions are not asserted to be those notes' stackups.
+
+## Prepare a fabrication review
+
+1. Record the drawing revision, layer count, finished thickness, quantities, and signal and reference layers in the RFQ checklist. State which requirements are fixed and which need review.
+2. Identify controlled net classes, single-ended or differential targets, and tolerances. Specify known material grades, copper, drill and backdrill constraints, and permissible substitutions; mark missing inputs as open.
+3. Use a CSV construction or blueprint as a discussion aid only. Track unresolved engineering questions and written decisions, and agree a transfer method before sending controlled files.
+4. Agree coupon representation, test method, measurement window, acceptance limits, and reporting. A blank TDR report is not a test result, and a checklist is not a qualification.
+5. Use a stackup field solver for final impedance dimensions and obtain fabricator CAM/DFM review and project approvals before release. The via-stub estimate is a first-order planning aid; it does not replace appropriate signal-integrity or electromagnetic analysis.
+
+## Additional free resources
+
+- [Engineering resources and blank PDF formats](https://tovior.com/resources/) — the separate site provides formats for stackup review, engineering queries, a TDR coupon report, and second-source first-article review. These PDF files are not included in this repository.
+- [Impedance and via-stub estimator](https://tovior.com/resources/impedance-calculator/) — early estimates for discussion; confirm inputs and final design independently.
+- [Reference stackups and planning blueprints](https://tovior.com/resources/reference-stackups/) — illustrative examples for fabrication review.
+
+## License and scope
+
+The [MIT License](LICENSE) applies to Tovior-authored material in this repository only to the extent that Tovior / Foshan Teweiao Technology Co., Ltd. owns or can grant the relevant rights. It does not grant rights to trademarks or third-party assets. Materials hosted separately on the website are not part of this repository; see [SOURCES.md](SOURCES.md) for provenance and boundaries.
+
+`SHA256SUMS` records SHA-256 hashes for every repository file other than `SHA256SUMS` itself.
