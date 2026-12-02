@@ -21,6 +21,19 @@ The five stackup CSVs contain examples, not approved pressed constructions or ca
 4. Agree coupon representation, test method, measurement window, acceptance limits, and reporting. A blank TDR report is not a test result, and a checklist is not a qualification.
 5. Use a stackup field solver for final impedance dimensions and obtain fabricator CAM/DFM review and project approvals before release. The via-stub estimate is a first-order planning aid; it does not replace appropriate signal-integrity or electromagnetic analysis.
 
+## Free Browser Planning Tools & Engineering References
+
+These browser-based tools are provided on Tovior's website, separately from this repository:
+
+- [Impedance calculator](https://tovior.com/resources/impedance-calculator/) — explore initial trace geometry and impedance assumptions.
+- [Via aspect ratio and backdrill calculator](https://tovior.com/resources/via-aspect-ratio-and-backdrill-calculator/) — review hole aspect ratio and an estimated residual-stub resonance.
+- [Trace width and current calculator](https://tovior.com/resources/trace-width-and-current-calculator/) — explore first-order conductor width, voltage drop and spacing.
+- [Insertion loss and bandwidth calculator](https://tovior.com/resources/insertion-loss-and-bandwidth-calculator/) — estimate uniform-trace loss at a selected signaling frequency.
+- [RFQ package builder](https://tovior.com/resources/rfq-package-builder/) — assemble a reviewable fabrication-request summary.
+- [MEGTRON 6, FR408HR and RO4350B comparison](https://tovior.com/resources/megtron-6-vs-fr408hr-vs-ro4350b/) — compare manufacturer references and sample conditions; confirm project availability.
+
+Calculators provide first-order planning estimates, not measured results, complete channel simulations, qualified stackups or manufacturing guarantees. Verify material data, geometry and acceptance criteria with the design owner and fabricator. The RFQ builder puts selected values into a URL when prefilling the contact form; do not include confidential information.
+
 ## Additional free resources
 
 - [Engineering resources and blank PDF formats](https://tovior.com/resources/) — the separate site provides formats for stackup review, engineering queries, a TDR coupon report, and second-source first-article review. These PDF files are not included in this repository.
