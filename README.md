@@ -31,6 +31,7 @@ These browser-based tools are provided on Tovior's website, separately from this
 - [Insertion loss and bandwidth calculator](https://tovior.com/resources/insertion-loss-and-bandwidth-calculator/) — estimate uniform-trace loss at a selected signaling frequency.
 - [RFQ package builder](https://tovior.com/resources/rfq-package-builder/) — assemble a reviewable fabrication-request summary.
 - [BGA fanout and via-in-pad calculator](https://tovior.com/resources/bga-fanout-and-via-in-pad-calculator/) — explore first-order breakout geometry and review fabrication questions.
+- [Differential skew and length matching calculator](https://tovior.com/resources/differential-skew-and-length-matching-calculator/) — estimate uniform-medium delay and mismatch as an early timing discussion.
 - [High-speed PCB cost and lead-time drivers](https://tovior.com/resources/high-speed-pcb-cost-drivers-and-lead-time/) — review qualitative tradeoffs before requesting a quote.
 - [MEGTRON 6, FR408HR and RO4350B comparison](https://tovior.com/resources/megtron-6-vs-fr408hr-vs-ro4350b/) — compare manufacturer references and sample conditions; confirm project availability.
 
