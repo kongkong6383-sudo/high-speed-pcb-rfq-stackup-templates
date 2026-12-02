@@ -33,6 +33,7 @@ These browser-based tools are provided on Tovior's website, separately from this
 - [BGA fanout and via-in-pad calculator](https://tovior.com/resources/bga-fanout-and-via-in-pad-calculator/) — explore first-order breakout geometry and review fabrication questions.
 - [Differential skew and length matching calculator](https://tovior.com/resources/differential-skew-and-length-matching-calculator/) — estimate uniform-medium delay and mismatch as an early timing discussion.
 - [Second-source qualification checklist](https://tovior.com/resources/second-source-qualification-checklist/) — organize first-article and second-source review; this planning aid is not proof of qualification.
+- [4–16 layer high-speed stackup selection guide](https://tovior.com/resources/4-to-16-layer-high-speed-stackup-selection-guide/) — review reference-plane continuity and layer-count tradeoffs; confirm the final construction and acceptance criteria with the fabricator.
 - [Via-in-pad, dogbone and microvia decision guide](https://tovior.com/resources/via-in-pad-vippo-vs-dogbone-and-microvia/) — compare fabrication approaches for discussion; confirm project geometry and manufacturability.
 - [High-speed PCB cost and lead-time drivers](https://tovior.com/resources/high-speed-pcb-cost-drivers-and-lead-time/) — review qualitative tradeoffs before requesting a quote.
 - [MEGTRON 6, FR408HR and RO4350B comparison](https://tovior.com/resources/megtron-6-vs-fr408hr-vs-ro4350b/) — compare manufacturer references and sample conditions; confirm project availability.
