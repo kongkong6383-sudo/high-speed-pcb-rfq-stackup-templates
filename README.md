@@ -47,3 +47,15 @@ Calculators provide first-order planning estimates, not measured results, comple
 The [MIT License](LICENSE) applies to Tovior-authored material in this repository only to the extent that Tovior / Foshan Teweiao Technology Co., Ltd. owns or can grant the relevant rights. It does not grant rights to trademarks or third-party assets. Materials hosted separately on the website are not part of this repository; see [SOURCES.md](SOURCES.md) for provenance and boundaries.
 
 `SHA256SUMS` records SHA-256 hashes for every repository file other than `SHA256SUMS` itself.
+
+### Verify checksums on Windows
+
+Git may convert line endings during checkout, changing working-tree file hashes. For a fresh byte-preserving checkout, run the following in Git Bash:
+
+```bash
+git clone --config core.autocrlf=false https://github.com/kongkong6383-sudo/high-speed-pcb-rfq-stackup-templates.git
+cd high-speed-pcb-rfq-stackup-templates
+sha256sum -c SHA256SUMS
+```
+
+For an existing Windows checkout that converted LF to CRLF, compare hashes of the original Git blobs rather than converted working-tree bytes. For example, run `git show HEAD:LICENSE | sha256sum` and compare its output with the LICENSE entry in `git show HEAD:SHA256SUMS`; repeat for each listed path.
