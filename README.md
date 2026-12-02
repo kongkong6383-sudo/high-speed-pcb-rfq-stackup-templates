@@ -30,6 +30,8 @@ These browser-based tools are provided on Tovior's website, separately from this
 - [Trace width and current calculator](https://tovior.com/resources/trace-width-and-current-calculator/) — explore first-order conductor width, voltage drop and spacing.
 - [Insertion loss and bandwidth calculator](https://tovior.com/resources/insertion-loss-and-bandwidth-calculator/) — estimate uniform-trace loss at a selected signaling frequency.
 - [RFQ package builder](https://tovior.com/resources/rfq-package-builder/) — assemble a reviewable fabrication-request summary.
+- [BGA fanout and via-in-pad calculator](https://tovior.com/resources/bga-fanout-and-via-in-pad-calculator/) — explore first-order breakout geometry and review fabrication questions.
+- [High-speed PCB cost and lead-time drivers](https://tovior.com/resources/high-speed-pcb-cost-drivers-and-lead-time/) — review qualitative tradeoffs before requesting a quote.
 - [MEGTRON 6, FR408HR and RO4350B comparison](https://tovior.com/resources/megtron-6-vs-fr408hr-vs-ro4350b/) — compare manufacturer references and sample conditions; confirm project availability.
 
 Calculators provide first-order planning estimates, not measured results, complete channel simulations, qualified stackups or manufacturing guarantees. Verify material data, geometry and acceptance criteria with the design owner and fabricator. The RFQ builder puts selected values into a URL when prefilling the contact form; do not include confidential information.
